@@ -111,6 +111,6 @@ Contributions are welcome!
 - Python Official Documentation  
 
 ## 👨‍💻 Author
-Your Name
-
+Shivansh Singhal
+23BAI10696
 ---
